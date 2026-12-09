@@ -1,20 +1,20 @@
 {
-  "name": "snuggs",
-  "package": "snuggs",
-  "version": "1.0.0",
-  "title": "مكتبة snuggs — مكتبة snuggs للغة APL للغة APL",
-  "description": "مكتبة snuggs للغة APL. كلمات عربية للغة APL تلف حزمة snuggs.",
-  "entry": "snuggs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "snuggs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "snuggs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-snuggs"
+ "name": "snuggs",
+ "package": "snuggs",
+ "version": "1.0.0",
+ "title": "مكتبة snuggs للغة APL",
+ "description": "مكتبة snuggs للغة APL. كلمات عربية للغة APL تلف حزمة snuggs.",
+ "entry": "snuggs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "snuggs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "snuggs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-snuggs"
 }
